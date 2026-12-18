@@ -1,1 +1,1 @@
-liberica-openjdk-debian:17.0.21.1
+bellsoft/liberica-openjdk-debian:17.0.21.1
